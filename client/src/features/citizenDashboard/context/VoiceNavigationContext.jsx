@@ -68,8 +68,8 @@ export const VoiceNavigationProvider = ({ children }) => {
     }
 
     return () => {
-      if (recognitionInstance) {
-        recognitionInstance.abort();
+      if (recognition) {
+        recognition.abort();
       }
       if (synth) {
         synth.cancel();

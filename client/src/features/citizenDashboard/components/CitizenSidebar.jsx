@@ -30,7 +30,7 @@ const Satellite = ({ className }) => (
 const Cloud = ({ className }) => (
   <svg className={className} width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
     <path d="M17.5 19c0-1.7-1.3-3-3-3h-11c-1.7 0-3 1.3-3 3s1.3 3 3 3h11c1.7 0 3-1.3 3-3z" />
-    <path d="M17.5 16c3 0 5.5-2.5 5.5-5.5S20.5 5 17.5 5c-0.3 0-0.6 0-0.9 0.1C15.8 2.6 13.2 1 10.5 1 6.4 1 3 4.4 3 8.5c0 0.3 0 0.6 0.1 0.9 0.1C1.8 9.1 0 11.4 0 14c0 3.3 2.7 6 6 6h11.5z" />
+    <path d="M17.5 16c3 0 5.5-2.5 5.5-5.5S20.5 5 17.5 5c-0.3 0-0.6 0-0.9 0.1C15.8 2.6 13.2 1 10.5 1 6.4 1 3 4.4 3 8.5c0 0.3 0 0.6 0.1 0.9 C1.8 9.1 0 11.4 0 14c0 3.3 2.7 6 6 6h11.5z" />
   </svg>
 );
 
